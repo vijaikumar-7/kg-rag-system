@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Data
+data/processed/*
+data/graphs/*
+!data/documents/sample.txt
+
+# Models
+models/*
+*.pkl
+*.pth
+
+# Logs
+logs/*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+
+# ChromaDB
+chroma/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Environment
+.env
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+venv/
+ENV/
+*.pyc
+
+# Data (don't commit large files)
+data/papers/*.pdf
+data/legal/*.pdf
+data/medical/*.pdf
+data/enterprise/*.pdf
+data/documents/*.pdf
+data/processed/*
+data/graphs/*
+
+# Models
+models/
+*.pkl
+*.pth
+*.bin
+
+# Logs
+logs/*.log
+
+# ChromaDB
+chroma/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

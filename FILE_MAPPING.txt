@@ -1,0 +1,43 @@
+=============================================================================
+FILE MAPPING - Which Artifact to Copy Where
+=============================================================================
+
+REQUIRED FILES TO COPY:
+
+1. src/main.py
+   Source: Artifact 1 "Complete KG-RAG System Implementation"
+   The entire main.py code
+
+2. install.sh  
+   Source: Artifact 6 "Auto-Install Script"
+   Make executable: chmod +x install.sh
+
+3. examples/demo.py
+   Source: Artifact 8 "Simple Demo (Copy & Run This!)"
+   The entire demo script
+
+4. examples/advanced_examples.py
+   Source: Artifact 4 "Advanced Examples & Use Cases"
+   Complete advanced examples
+
+5. examples/api_server.py
+   Source: Artifact 3 "requirements.txt & Setup Scripts"
+   Look for the API_CODE section
+
+OPTIONAL BUT RECOMMENDED:
+
+6. Additional utility files from Artifact 3
+   - Enhanced retrieval code
+   - Evaluation suite
+   - Graph algorithms
+
+=============================================================================
+INSTALLATION ORDER:
+=============================================================================
+
+1. Run this generator script: bash generate_project.sh
+2. Copy the 5 required files listed above
+3. Run: bash install.sh
+4. Test: python examples/demo.py
+
+=============================================================================

@@ -1,0 +1,10 @@
+Artificial Intelligence (AI) is the simulation of human intelligence by machines.
+Machine Learning (ML) is a subset of AI that enables systems to learn from data.
+Deep Learning uses neural networks with multiple layers to process information.
+Natural Language Processing (NLP) applies AI to understand human language.
+
+The Transformer architecture revolutionized NLP in 2017. BERT is a bidirectional
+transformer model for understanding text. GPT is a generative transformer model.
+Retrieval-Augmented Generation (RAG) combines information retrieval with text generation.
+Knowledge graphs store entities and relationships in a structured format, enabling
+more sophisticated reasoning and context retrieval in AI systems.

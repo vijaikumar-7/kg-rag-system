@@ -1,0 +1,15 @@
+
+        Case: Smith v. Jones (2020)
+        Court: Supreme Court
+        
+        Facts: Plaintiff John Smith filed lawsuit against ABC Corporation
+        alleging breach of contract. Contract dated January 1, 2019, specified
+        delivery terms that were allegedly not met.
+        
+        Holdings: Court ruled in favor of plaintiff, citing precedent from
+        Johnson v. Williams (2015) and Uniform Commercial Code § 2-601.
+        
+        Damages: $500,000 compensatory damages plus attorney fees.
+        
+        Legal Principles: Material breach, Perfect tender rule, Contractual obligations
+        
